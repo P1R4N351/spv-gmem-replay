@@ -1,0 +1,6 @@
+*.o
+*.a
+*.dSYM/
+test_spv_gmem_replay
+test_spv_gmem_replay_asan
+.test_spv_gmem_replay_*.spv
