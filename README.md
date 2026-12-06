@@ -52,3 +52,12 @@ Optional SPIR-V validation runs automatically if `spirv-val` is on `PATH` or poi
 
 - **Offline Validation (Linux NDK r28 spirv-val) (`OoT Switch 2 v131072` library, `282` vertex shaders):** `281/282` parity via SPIR-V interpreter check (`1` module un-rewritten conservatively) and `0` `spirv-val --target-env vulkan1.3` validation errors.
 - **AYN Thor (`Adreno 740`, Turnip `27.0.0-devel`):** Rewrote heavy OoT vertex shaders live (`70–71` call sites per module across `7` vertex shaders observed in Kokiri Forest) and prewarmed `324/324` device-local pipeline keys cleanly.
+
+## Support
+
+If this project is useful to you, tips are appreciated:
+
+- **Bitcoin (BTC, Native SegWit):** `bc1q4a3lqcg87rvw7vxulausdqhhuwkwwa6w6v4mxx`
+- **Ethereum & EVM (ETH / USDC / USDT):** `0x9148A3340B89ACB3EB3d17CCCDf2758A746E0991`
+- **Solana (SOL / USDC-SOL):** `EcfjgTCw24U3YLVdt631bZy2E9KjxzZzEE5ua3HiYajA`
+- **Litecoin (LTC, Native SegWit):** `ltc1q4h33r6favcstm4y3ckz6us066qk5vvuc0vd36z`
