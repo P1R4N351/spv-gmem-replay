@@ -1,6 +1,6 @@
 # spv-gmem-replay
 
-Zero-dependency C11 (`MIT`) SPIR-V binary rewriter for straight-line vertex shaders that emulate raw 64-bit GPU pointers (buffer device address / guest virtual addresses) through a runtime descriptor pool table.
+Zero-dependency C11 SPIR-V binary rewriter for straight-line vertex shaders that emulate raw 64-bit GPU pointers (buffer device address / guest virtual addresses) through a runtime descriptor pool table.
 
 ## Problem
 
@@ -52,6 +52,13 @@ Optional SPIR-V validation runs automatically if `spirv-val` is on `PATH` or poi
 
 - **Offline Validation (Linux NDK r28 spirv-val) (`OoT Switch 2 v131072` library, `282` vertex shaders):** `281/282` parity via SPIR-V interpreter check (`1` module un-rewritten conservatively) and `0` `spirv-val --target-env vulkan1.3` validation errors.
 - **AYN Thor (`Adreno 740`, Turnip `27.0.0-devel`):** Rewrote heavy OoT vertex shaders live (`70–71` call sites per module across `7` vertex shaders observed in Kokiri Forest) and prewarmed `324/324` device-local pipeline keys cleanly.
+
+## Licence
+
+Code: [PolyForm Noncommercial 1.0.0](LICENSE). Documentation: [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+You may use, change and share this for any noncommercial purpose. You may not sell it or use it commercially.
+
+Versions published before 2026-12-26 (up to 0.1.0) were released under the MIT License, and copies of them keep that licence.
 
 ## Support
 

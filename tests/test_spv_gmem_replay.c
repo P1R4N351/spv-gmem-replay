@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Self-contained C11 unit tests for spv-gmem-replay.
 #include "spv_gmem_replay.h"
 #include <assert.h>

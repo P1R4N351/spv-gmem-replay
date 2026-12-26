@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
 // Runtime C11 SPIR-V rewrite for straight-line vertex shaders with global-memory
 // pool-table lookups (raw global memory loads via BDA pool tables).
 #include "spv_gmem_replay.h"
